@@ -1,0 +1,257 @@
+[
+  {
+    "model": "empty_parking_spot_detector.keras",
+    "display_name": "Original Custom CNN (Legacy)",
+    "split": "test_historical",
+    "input_shape": [
+      null,
+      48,
+      48,
+      1
+    ],
+    "classes": [
+      "empty",
+      "occupied"
+    ],
+    "image_count": 6413,
+    "accuracy": 0.8008732262591611,
+    "balanced_accuracy": 0.7413395446026141,
+    "empty_precision": 0.6063511084481725,
+    "empty_recall": 0.6200980392156863,
+    "empty_f1": 0.6131475310511966,
+    "empty_support": 1632,
+    "occupied_precision": 0.8693086003372681,
+    "occupied_recall": 0.8625810499895419,
+    "occupied_f1": 0.8659317585301838,
+    "occupied_support": 4781,
+    "macro_precision": 0.7378298543927203,
+    "macro_recall": 0.7413395446026141,
+    "macro_f1": 0.7395396447906901,
+    "weighted_precision": 0.8023903675658656,
+    "weighted_recall": 0.8008732262591611,
+    "weighted_f1": 0.8016024494321475,
+    "false_vacant_count": 657,
+    "false_occupied_count": 620,
+    "false_vacant_rate": 0.13741895001045806,
+    "false_occupied_rate": 0.3799019607843137,
+    "average_inference_seconds": 0.0014855312231405406,
+    "inference_hardware": "Colab CPU",
+    "confusion_matrix": [
+      [
+        1012,
+        620
+      ],
+      [
+        657,
+        4124
+      ]
+    ],
+    "size_bytes": 47849108,
+    "embedded_preprocessing": false,
+    "normalization": "float32 [0,1]"
+  },
+  {
+    "model": "custom_cnn_v2.keras",
+    "display_name": "Custom CNN (Improved)",
+    "split": "test_historical",
+    "input_shape": [
+      null,
+      96,
+      96,
+      1
+    ],
+    "classes": [
+      "empty",
+      "occupied"
+    ],
+    "image_count": 6413,
+    "accuracy": 0.851395602682052,
+    "balanced_accuracy": 0.8252680647661701,
+    "empty_precision": 0.6844106463878327,
+    "empty_recall": 0.7720588235294118,
+    "empty_f1": 0.7255974661675785,
+    "empty_support": 1632,
+    "occupied_precision": 0.9186351706036745,
+    "occupied_recall": 0.8784773060029283,
+    "occupied_f1": 0.8981075590719555,
+    "occupied_support": 4781,
+    "macro_precision": 0.8015229084957536,
+    "macro_recall": 0.8252680647661701,
+    "macro_f1": 0.811852512619767,
+    "weighted_precision": 0.8590289919789662,
+    "weighted_recall": 0.851395602682052,
+    "weighted_f1": 0.854206659084439,
+    "false_vacant_count": 581,
+    "false_occupied_count": 372,
+    "false_vacant_rate": 0.12152269399707175,
+    "false_occupied_rate": 0.22794117647058823,
+    "average_inference_seconds": 0.002569049205987861,
+    "inference_hardware": "Colab CPU",
+    "confusion_matrix": [
+      [
+        1260,
+        372
+      ],
+      [
+        581,
+        4200
+      ]
+    ],
+    "size_bytes": 268691,
+    "embedded_preprocessing": false,
+    "normalization": "float32 [0,1]"
+  },
+  {
+    "model": "mobilenetv2.keras",
+    "display_name": "MobileNetV2",
+    "split": "test_historical",
+    "input_shape": [
+      null,
+      96,
+      96,
+      3
+    ],
+    "classes": [
+      "empty",
+      "occupied"
+    ],
+    "image_count": 6413,
+    "accuracy": 0.8227038827381881,
+    "balanced_accuracy": 0.8419441898282007,
+    "empty_precision": 0.6039479210415791,
+    "empty_recall": 0.8811274509803921,
+    "empty_f1": 0.7166708198355345,
+    "empty_support": 1632,
+    "occupied_precision": 0.9518849206349206,
+    "occupied_recall": 0.8027609286760092,
+    "occupied_f1": 0.8709860433450585,
+    "occupied_support": 4781,
+    "macro_precision": 0.7779164208382499,
+    "macro_recall": 0.8419441898282007,
+    "macro_f1": 0.7938284315902965,
+    "weighted_precision": 0.8633408409005789,
+    "weighted_recall": 0.8227038827381881,
+    "weighted_f1": 0.831715429783926,
+    "false_vacant_count": 943,
+    "false_occupied_count": 194,
+    "false_vacant_rate": 0.1972390713239908,
+    "false_occupied_rate": 0.11887254901960784,
+    "average_inference_seconds": 0.00411875358958378,
+    "inference_hardware": "Colab CPU",
+    "confusion_matrix": [
+      [
+        1438,
+        194
+      ],
+      [
+        943,
+        3838
+      ]
+    ],
+    "size_bytes": 9940595,
+    "embedded_preprocessing": false,
+    "normalization": "float32 [-1,1]"
+  },
+  {
+    "model": "custom_cnn_colab_v3.keras",
+    "display_name": "Custom CNN V3 (Colab)",
+    "split": "test_historical",
+    "input_shape": [
+      null,
+      128,
+      128,
+      3
+    ],
+    "classes": [
+      "empty",
+      "occupied"
+    ],
+    "image_count": 6413,
+    "accuracy": 0.8724465928582567,
+    "balanced_accuracy": 0.8486688782394364,
+    "empty_precision": 0.7263626251390434,
+    "empty_recall": 0.8002450980392157,
+    "empty_f1": 0.7615160349854228,
+    "empty_support": 1632,
+    "occupied_precision": 0.9293607800650054,
+    "occupied_recall": 0.897092658439657,
+    "occupied_f1": 0.9129416773094934,
+    "occupied_support": 4781,
+    "macro_precision": 0.8278617026020244,
+    "macro_recall": 0.8486688782394364,
+    "macro_f1": 0.8372288561474581,
+    "weighted_precision": 0.8777011841131622,
+    "weighted_recall": 0.8724465928582567,
+    "weighted_f1": 0.8744064132719316,
+    "false_vacant_count": 492,
+    "false_occupied_count": 326,
+    "false_vacant_rate": 0.10290734156034302,
+    "false_occupied_rate": 0.19975490196078433,
+    "average_inference_seconds": 0.019369743434118236,
+    "inference_hardware": "Colab CPU",
+    "confusion_matrix": [
+      [
+        1306,
+        326
+      ],
+      [
+        492,
+        4289
+      ]
+    ],
+    "size_bytes": 928442,
+    "embedded_preprocessing": false,
+    "normalization": "float32 [0,1]"
+  },
+  {
+    "model": "mobilenetv2_colab_v2.keras",
+    "display_name": "MobileNetV2 V2 (Colab)",
+    "split": "test_historical",
+    "input_shape": [
+      null,
+      224,
+      224,
+      3
+    ],
+    "classes": [
+      "empty",
+      "occupied"
+    ],
+    "image_count": 6413,
+    "accuracy": 0.9109621082176829,
+    "balanced_accuracy": 0.8971009890046795,
+    "empty_precision": 0.7988732394366197,
+    "empty_recall": 0.8688725490196079,
+    "empty_f1": 0.8324038743762842,
+    "empty_support": 1632,
+    "occupied_precision": 0.9538594221647262,
+    "occupied_recall": 0.9253294289897511,
+    "occupied_f1": 0.9393778532752947,
+    "occupied_support": 4781,
+    "macro_precision": 0.8763663308006729,
+    "macro_recall": 0.8971009890046795,
+    "macro_f1": 0.8858908638257894,
+    "weighted_precision": 0.9144180608342615,
+    "weighted_recall": 0.9109621082176829,
+    "weighted_f1": 0.9121547855124402,
+    "false_vacant_count": 357,
+    "false_occupied_count": 214,
+    "false_vacant_rate": 0.0746705710102489,
+    "false_occupied_rate": 0.13112745098039216,
+    "average_inference_seconds": 0.04135819425697814,
+    "inference_hardware": "Colab CPU",
+    "confusion_matrix": [
+      [
+        1418,
+        214
+      ],
+      [
+        357,
+        4424
+      ]
+    ],
+    "size_bytes": 10282423,
+    "embedded_preprocessing": true,
+    "normalization": "embedded_rescaling_0_255_to_minus1_1"
+  }
+]

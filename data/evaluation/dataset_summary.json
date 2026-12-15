@@ -1,0 +1,38 @@
+{
+  "preset": "medium",
+  "seed": 42,
+  "total_images": 94675,
+  "removed_duplicates": 2,
+  "removed_leakage": 2,
+  "leakage_verified_zero_overlap": true,
+  "split_class_counts": {
+    "test_historical/empty": 1632,
+    "test_historical/occupied": 4781,
+    "test_independent/empty": 6160,
+    "test_independent/occupied": 5838,
+    "train/empty": 27219,
+    "train/occupied": 28883,
+    "val/empty": 9784,
+    "val/occupied": 10378
+  },
+  "dataset_breakdown": {
+    "test_historical/CNRPark/empty": 1632,
+    "test_historical/CNRPark/occupied": 4781,
+    "test_independent/CNR-EXT/empty": 2692,
+    "test_independent/CNR-EXT/occupied": 3306,
+    "test_independent/PKLot/empty": 3468,
+    "test_independent/PKLot/occupied": 2532,
+    "train/CNR-EXT/empty": 21453,
+    "train/CNR-EXT/occupied": 22640,
+    "train/CNRPark/empty": 1266,
+    "train/CNRPark/occupied": 1743,
+    "train/PKLot/empty": 4500,
+    "train/PKLot/occupied": 4500,
+    "val/CNR-EXT/empty": 4000,
+    "val/CNR-EXT/occupied": 4000,
+    "val/CNRPark/empty": 1284,
+    "val/CNRPark/occupied": 1878,
+    "val/PKLot/empty": 4500,
+    "val/PKLot/occupied": 4500
+  }
+}

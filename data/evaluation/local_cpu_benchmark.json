@@ -1,0 +1,11 @@
+{
+  "model": "custom_cnn_colab_v3.keras",
+  "batch_size": 16,
+  "saved_policy_batch16_ms_per_patch": 22.795,
+  "cpu_float32_batch16_ms_per_patch": 9.854,
+  "saved_policy_6413_ms_per_patch": 30.73,
+  "cpu_float32_6413_ms_per_patch": 9.4,
+  "max_abs_prob_diff_6413": 0.006401,
+  "argmax_disagreements_6413": 0,
+  "cpu_note": "In-memory float32 CPU inference clone preserves 6,413/6,413 argmax predictions (0 disagreements) while avoiding mixed_float16 Eigen fallback on non-AVX-512 Windows CPUs."
+}

@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "input_size": 128,
+  "channels": 3,
+  "batch_size": 64,
+  "epochs_requested": 15,
+  "epochs_completed": 15,
+  "optimizer": "adamw",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "dropout_rate": 0.35,
+  "l2_weight": 0.0001,
+  "mixed_precision": true,
+  "class_weight": {
+    "0": 1.0305668834270179,
+    "1": 0.9711941280337915
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "commit": "bcdaa19",
+  "note": "Measured locally against Custom CNN (custom_cnn_colab_v3.keras) using TFLite FP32 CPU inference. Uncertain predictions are never counted as correct in overall accuracy. The 11,998-patch independent test set used in Colab is not stored locally and was not re-run.",
+  "splits": [
+    {
+      "split": "test",
+      "elapsed_seconds": 69.89,
+      "empty_support": 1632,
+      "occupied_support": 4781,
+      "original_binary_cnn": {
+        "total": 6413,
+        "correct_overall": 5551,
+        "overall_accuracy": 0.8655855293934196,
+        "false_vacant": 533,
+        "false_occupied": 329,
+        "uncertain_total": 0,
+        "uncertain_on_empty": 0,
+        "uncertain_on_occupied": 0,
+        "classification_coverage": 1.0,
+        "confident_count": 6413,
+        "accuracy_among_confident": 0.8655855293934196
+      },
+      "updated_pipeline_bcdaa19": {
+        "total": 6413,
+        "correct_overall": 5592,
+        "overall_accuracy": 0.8719787930765632,
+        "false_vacant": 445,
+        "false_occupied": 299,
+        "uncertain_total": 77,
+        "uncertain_on_empty": 25,
+        "uncertain_on_occupied": 52,
+        "classification_coverage": 0.9879931389365352,
+        "confident_count": 6336,
+        "accuracy_among_confident": 0.8825757575757576
+      }
+    },
+    {
+      "split": "val",
+      "elapsed_seconds": 51.84,
+      "empty_support": 1284,
+      "occupied_support": 1878,
+      "original_binary_cnn": {
+        "total": 3162,
+        "correct_overall": 3160,
+        "overall_accuracy": 0.9993674889310563,
+        "false_vacant": 0,
+        "false_occupied": 2,
+        "uncertain_total": 0,
+        "uncertain_on_empty": 0,
+        "uncertain_on_occupied": 0,
+        "classification_coverage": 1.0,
+        "confident_count": 3162,
+        "accuracy_among_confident": 0.9993674889310563
+      },
+      "updated_pipeline_bcdaa19": {
+        "total": 3162,
+        "correct_overall": 3159,
+        "overall_accuracy": 0.9990512333965844,
+        "false_vacant": 0,
+        "false_occupied": 2,
+        "uncertain_total": 1,
+        "uncertain_on_empty": 1,
+        "uncertain_on_occupied": 0,
+        "classification_coverage": 0.9996837444655281,
+        "confident_count": 3161,
+        "accuracy_among_confident": 0.9993672888326479
+      }
+    },
+    {
+      "split": "train",
+      "elapsed_seconds": 48.75,
+      "empty_support": 1266,
+      "occupied_support": 1743,
+      "original_binary_cnn": {
+        "total": 3009,
+        "correct_overall": 3005,
+        "overall_accuracy": 0.998670654702559,
+        "false_vacant": 0,
+        "false_occupied": 4,
+        "uncertain_total": 0,
+        "uncertain_on_empty": 0,
+        "uncertain_on_occupied": 0,
+        "classification_coverage": 1.0,
+        "confident_count": 3009,
+        "accuracy_among_confident": 0.998670654702559
+      },
+      "updated_pipeline_bcdaa19": {
+        "total": 3009,
+        "correct_overall": 2996,
+        "overall_accuracy": 0.9956796277833168,
+        "false_vacant": 0,
+        "false_occupied": 12,
+        "uncertain_total": 1,
+        "uncertain_on_empty": 1,
+        "uncertain_on_occupied": 0,
+        "classification_coverage": 0.9996676636756398,
+        "confident_count": 3008,
+        "accuracy_among_confident": 0.9960106382978723
+      }
+    }
+  ],
+  "full_scenes": {
+    "parkingarea_image": {
+      "total_spaces": 39,
+      "unavailable_truth": [
+        16,
+        20,
+        23,
+        24,
+        29,
+        31,
+        36,
+        38
+      ],
+      "original_binary_cnn": {
+        "total": 39,
+        "correct_overall": 36,
+        "overall_accuracy": 0.9230769230769231,
+        "false_vacant": 3,
+        "false_occupied": 0,
+        "uncertain_total": 0,
+        "uncertain_on_empty": 0,
+        "uncertain_on_occupied": 0,
+        "classification_coverage": 1.0,
+        "confident_count": 39,
+        "accuracy_among_confident": 0.9230769230769231
+      },
+      "updated_pipeline_bcdaa19": {
+        "total": 39,
+        "correct_overall": 37,
+        "overall_accuracy": 0.9487179487179487,
+        "false_vacant": 0,
+        "false_occupied": 0,
+        "uncertain_total": 2,
+        "uncertain_on_empty": 0,
+        "uncertain_on_occupied": 2,
+        "classification_coverage": 0.9487179487179487,
+        "confident_count": 37,
+        "accuracy_among_confident": 1.0
+      }
+    },
+    "parking_crop_loop_video_10frames": {
+      "total_space_frames": 140,
+      "frames_sampled": [
+        0,
+        536,
+        1608,
+        2680,
+        3216,
+        3753,
+        4825,
+        6433,
+        7506,
+        8578
+      ],
+      "original_binary_cnn": {
+        "total": 140,
+        "correct_overall": 135,
+        "overall_accuracy": 0.9642857142857143,
+        "false_vacant": 5,
+        "false_occupied": 0,
+        "uncertain_total": 0,
+        "uncertain_on_empty": 0,
+        "uncertain_on_occupied": 0,
+        "classification_coverage": 1.0,
+        "confident_count": 140,
+        "accuracy_among_confident": 0.9642857142857143
+      },
+      "updated_pipeline_bcdaa19": {
+        "total": 140,
+        "correct_overall": 139,
+        "overall_accuracy": 0.9928571428571429,
+        "false_vacant": 0,
+        "false_occupied": 0,
+        "uncertain_total": 1,
+        "uncertain_on_empty": 0,
+        "uncertain_on_occupied": 1,
+        "classification_coverage": 0.9928571428571429,
+        "confident_count": 139,
+        "accuracy_among_confident": 1.0
+      }
+    }
+  }
+}

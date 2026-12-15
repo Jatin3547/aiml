@@ -1,0 +1,52 @@
+{
+  "model_name": "Custom CNN V3 (Colab)",
+  "architecture": "Custom CNN V3 (128x128x3, Conv2D stem + SeparableConv2D blocks + GAP + Dense)",
+  "input_height": 128,
+  "input_width": 128,
+  "input_channels": 3,
+  "color_format": "rgb",
+  "input_dtype": "float32",
+  "normalization": "float32 [0,1]",
+  "class_order": [
+    "empty",
+    "occupied"
+  ],
+  "output_format": "softmax_2",
+  "embedded_preprocessing": false,
+  "training_dataset": "ParkSight Colab Prepared (medium)",
+  "dataset_split_info": {
+    "test_historical/empty": 1632,
+    "test_historical/occupied": 4781,
+    "test_independent/empty": 6160,
+    "test_independent/occupied": 5838,
+    "train/empty": 27219,
+    "train/occupied": 28883,
+    "val/empty": 9784,
+    "val/occupied": 10378
+  },
+  "training_configuration": {
+    "seed": 42,
+    "input_size": 128,
+    "channels": 3,
+    "batch_size": 64,
+    "epochs_requested": 15,
+    "epochs_completed": 15,
+    "optimizer": "adamw",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "dropout_rate": 0.35,
+    "l2_weight": 0.0001,
+    "mixed_precision": true,
+    "class_weight": {
+      "0": 1.0305668834270179,
+      "1": 0.9711941280337915
+    }
+  },
+  "tensorflow_version": "2.21.0",
+  "keras_version": "3.15.1",
+  "evaluation_metrics": {
+    "best_val_loss": 0.11891788244247437,
+    "best_val_accuracy": 0.9690507054328918
+  },
+  "training_date": "2026-12-14T09:26:18.662392+00:00"
+}
